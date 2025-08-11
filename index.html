@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gallery Ucapan Sweet 16 Syafira 💖</title>
+  <style>
+    :root{
+      --bg1: #fff0f6;
+      --bg2: #ffeef8;
+      --accent: #ff4da6;
+      --card-bg: rgba(255,255,255,0.8);
+      --glass: rgba(255,255,255,0.6);
+      --shadow: 0 10px 30px rgba(255,77,166,0.12);
+      --radius: 18px;
+      --gap: 36px;
+      --max-width: 720px;
+    }
+
+    /* Page */
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      min-height:100vh;
+      font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg, var(--bg1), var(--bg2));
+      color:#4a1538;
+      display:flex;
+      align-items:flex-start;
+      justify-content:center;
+      padding:48px 20px;
+    }
+
+    /* Container */
+    .wrap{
+      width:100%;
+      max-width:var(--max-width);
+      background: linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,255,255,0.45));
+      border-radius: 24px;
+      padding:28px;
+      box-shadow: var(--shadow);
+      position:relative;
+      overflow:hidden;
+      border:1px solid rgba(255,77,166,0.06);
+    }
+
+    /* Header */
+    .header{
+      text-align:center;
+      margin-bottom:18px;
+    }
+    .title{
+      font-size:1.8rem;
+      margin:0;
+      color:var(--accent);
+      letter-spacing:0.6px;
+    }
+    .subtitle{
+      margin:6px 0 0;
+      font-size:0.95rem;
+      color:#7b3a58;
+      opacity:0.85;
+    }
+
+    /* Vertical gallery list */
+    .gallery{
+      display:flex;
+      flex-direction:column;
+      gap:var(--gap);
+      padding-bottom:28px;
+    }
+
+    /* Polaroid card */
+    .card{
+      background:var(--card-bg);
+      border-radius:16px;
+      padding:14px;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+      transition: transform 350ms cubic-bezier(.2,.9,.3,1), box-shadow 250ms;
+      position:relative;
+      border:1px solid rgba(255,255,255,0.6);
+      backdrop-filter: blur(6px);
+    }
+    .card:hover{
+      transform: translateY(-8px) scale(1.01);
+      box-shadow: 0 18px 44px rgba(255,77,166,0.14);
+    }
+
+    .photo{
+      width:100%;
+      max-width:640px;
+      border-radius:12px;
+      overflow:hidden;
+      border:6px solid white; /* polaroid white border */
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+    .photo img{
+      display:block;
+      width:100%;
+      height:auto;
+      transition: transform 450ms ease;
+    }
+    .card:hover .photo img{
+      transform: scale(1.03);
+    }
+
+    .caption{
+      margin-top:12px;
+      font-weight:600;
+      color:#5a1840;
+      display:flex;
+      gap:8px;
+      align-items:center;
+    }
+    .caption small{
+      display:block;
+      font-weight:400;
+      color:#7d445f;
+      opacity:0.95;
+      font-size:0.92rem;
+    }
+
+    /* little ribbon top-left */
+    .ribbon{
+      position:absolute;
+      top:18px;
+      left:-40px;
+      transform:rotate(-12deg);
+      background: linear-gradient(90deg,#ff8ccf,#ff4da6);
+      color:white;
+      padding:8px 86px;
+      font-weight:700;
+      letter-spacing:0.6px;
+      box-shadow: 0 6px 18px rgba(255,77,166,0.12);
+      border-radius:8px;
+      font-size:0.9rem;
+    }
+
+    /* Floating heart confetti */
+    .floating{
+      position:absolute;
+      pointer-events:none;
+      inset:0;
+      z-index:5;
+      overflow:visible;
+    }
+    .floating i{
+      position:absolute;
+      font-style:normal;
+      opacity:0.95;
+      transform-origin:center;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.06);
+      animation: floaty linear infinite;
+    }
+    @keyframes floaty{
+      0%{ transform: translateY(0) scale(0.9) rotate(0deg); opacity:1;}
+      100%{ transform: translateY(-420px) scale(1.1) rotate(30deg); opacity:0;}
+    }
+
+    /* responsive */
+    @media (max-width:720px){
+      body{padding:28px 12px}
+      .ribbon{left:-20px;padding:8px 58px}
+    }
+
+    /* small caption badge */
+    .badge{
+      background:linear-gradient(180deg,#fff3f8,#ffe6f2);
+      padding:6px 10px;
+      border-radius:999px;
+      font-size:0.85rem;
+      color:#a32b66;
+      border:1px solid rgba(163,43,102,0.06);
+      box-shadow: 0 6px 18px rgba(163,43,102,0.04);
+    }
+
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="ribbon">Happy Sweet 16 • Syafira</div>
+
+    <div class="header">
+        <div style="height:50px;"></div>
+      <h1 class="title">Untuk Syafira — 16 Tahun Sayang💖</h1>
+      <div class="subtitle">Ini aku buatin dengan penuh kash sayang xixixi</div>
+    </div>
+
+    <div class="gallery">
+      <!-- CARD 1 -->
+      <figure class="card">
+        <div class="photo">
+          <!-- contoh: Unsplash random images berdasarkan keyword pink,aesthetic -->
+          <img src="foto1.jpg.jpg" alt="Foto 1 - Pink Portrait">
+        </div>
+        <figcaption class="caption">
+          <span class="badge">Momen Pertama</span>
+          <small>Semoga setiap harimu dipenuhi tawa dan keceriaan.</small>
+        </figcaption>
+      </figure>
+
+      <!-- CARD 2 -->
+      <figure class="card">
+        <div class="photo">
+          <img src="foto2.jpg.jpg" alt="Foto 2 - Bunga Pink">
+        </div>
+        <figcaption class="caption">
+          <span class="badge">Cantik selalu</span>
+          <small>Seperti bunga yang mekar—semoga harum masa depanmu.</small>
+        </figcaption>
+      </figure>
+
+      <!-- CARD 3 -->
+      <figure class="card">
+        <div class="photo">
+          <img src="foto3.jpg.jpg" alt="Foto 3 - Kue Ultah">
+        </div>
+        <figcaption class="caption">
+          <span class="badge">Potong Kue</span>
+          <small>Tiup lilinmu, dan buat permohonan paling manis.</small>
+        </figcaption>
+      </figure>
+
+      <!-- CARD 4 -->
+      <figure class="card">
+        <div class="photo">
+          <img src="foto4.jpg.jpg" alt="Foto 4 - Balon">
+        </div>
+        <figcaption class="caption">
+          <span class="badge">Pesta Balon</span>
+          <small>Terbang tinggi seperti balon—capailah mimpimu.</small>
+        </figcaption>
+      </figure>
+
+      <!-- CARD 5 -->
+      <figure class="card">
+        <div class="photo">
+          <img src="foto5.jpg.jpg" alt="Foto 5 - Strawberry Aesthetic">
+        </div>
+        <figcaption class="caption">
+          <span class="badge">Manis</span>
+          <small>Kamu manis banget, ingat itu selalu 💕</small>
+        </figcaption>
+      </figure>
+
+      <!-- CARD 6 -->
+      <figure class="card">
+        <div class="photo">
+          <img src="foto6.jpg.jpg" alt="Foto 6 - Sunset Pastel">
+        </div>
+        <figcaption class="caption">
+          <span class="badge">Senja</span>
+          <small>Semoga hari-harimu seindah senja yang lembut.</small>
+        </figcaption>
+      </figure>
+
+      <!-- CARD 7 -->
+      <figure class="card">
+        <div class="photo">
+          <img src="foto8.jpg.jpg" alt="Foto 8 - Senyum">
+        </div>
+        <figcaption class="caption">
+          <span class="badge">Selalu Senyum</span>
+          <small>Teruslah tersenyum — dunia jadi lebih cerah karena kamu.</small>
+        </figcaption>
+      </figure>
+    </div>
+
+    <!-- floating decorations (hearts, confetti, balon) -->
+    <div class="floating" aria-hidden="true">
+      <!-- generated hearts -->
+      <i style="left:12%; bottom:10px; font-size:20px; color:#ff6fa0; animation-duration:8s">❤</i>
+      <i style="left:28%; bottom:30px; font-size:16px; color:#ff9ccf; animation-duration:7s">❤</i>
+      <i style="left:46%; bottom:5px;  font-size:22px; color:#ff4da6; animation-duration:9s">❤</i>
+      <i style="left:64%; bottom:18px; font-size:18px; color:#ffd1ea; animation-duration:7.5s">❤</i>
+      <i style="left:82%; bottom:8px;  font-size:14px; color:#ff80bf; animation-duration:6.8s">❤</i>
+    </div>
+
+  </div>
+
+  <!-- Optional: simple script to suggest replacing images with personal ones -->
+  <script>
+    // Helpful tip: if you want to replace images with local files (Syafira photos),
+    // put the images in the same folder and change src="images/syafira1.jpg" etc.
+    // Example:
+    // document.querySelectorAll('.photo img')[0].src = 'images/syafira1.jpg';
+  </script>
+</body>
+</html>
